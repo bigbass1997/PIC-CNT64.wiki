@@ -13,6 +13,7 @@ While the analog stick reports _relative_ movement whenever it moves, the N64 co
 
 A user on the r/gifs subreddit posted [this animation](https://www.reddit.com/r/gifs/comments/9wmjyi/the_workings_of_an_analog_stick_on_an_n64/) which may help visualize the inner workings of the analog stick. The analog stick has a 6-pin connector:  
 <img src="https://github.com/bigbass1997/PIC-CNT64/blob/master/images/analogStickPinoutDiagram.png" width="256">  
-`VCC` is 3.3V which can be supplied by the microcontroller and in turn the N64 console. `GND` is common ground.  
-`XA` and `XB` are for the x-axis.  
-`YA` and `YB` for the y-axis.  
+`VCC` is 3.3V which can be supplied by the microcontroller and in turn the N64 console.  
+`GND` is common ground.  
+`XA` and `XB` are the signal pins for the x-axis.  
+`YA` and `YB` are for the y-axis.  
