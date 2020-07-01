@@ -1,5 +1,3 @@
-_**Check back later for a finished article, still working on documentation...**_  
-
 ### Circuit Overview
 At minimum the only things you need to run the microcontroller (MCU) is the MCU itself, a couple ceramic capacitors and a crystal (explained more in the #Clock section). The 3.3V used to power the MCU, and the GND, will come from the console itself via the controller port. If you are programming the MCU yourself, you can either power the MCU via the programmer at 5V or simply power it via the console. In the former case, be sure to disconnect the MCU/programmer from the console to avoid possibly sending 5V back to the console. In the latter, be sure that you have disabled the programmer's power supply to the MCU during programming.  
 
