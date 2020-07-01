@@ -4,8 +4,8 @@ _**Check back later for a finished article, still working on documentation...**_
 At minimum the only things you need to run the microcontroller (MCU) is the MCU itself, a couple ceramic capacitors and a crystal (explained more in the #Clock section). The 3.3V used to power the MCU, and the GND, will come from the console itself via the controller port. If you are programming the MCU yourself, you can either power the MCU via the programmer at 5V or simply power it via the console. In the former case, be sure to disconnect the MCU/programmer from the console to avoid possibly sending 5V back to the console. In the latter, be sure that you have disabled the programmer's power supply to the MCU during programming.  
 
 This is the minimum required to make a working controller. Although technically not all inputs need to be hooked up, they should not be left floating. When an input pin is floating, the slightest bit of static or interference can cause it to trigger (even just touching it with your finger for example). Thus, whether you have a switch hooked up or not, each input should be pulled down to ground.  
-<img src="https://raw.githubusercontent.com/bigbass1997/PIC-CNT64/master/images/mcu-pinout.png" width="600">
-<img src="https://raw.githubusercontent.com/bigbass1997/PIC-CNT64/master/images/without-debounce-inputs.png" width="512">  
+<a href="https://raw.githubusercontent.com/bigbass1997/PIC-CNT64/master/images/mcu-pinout.png" target=”_blank”><img src="https://raw.githubusercontent.com/bigbass1997/PIC-CNT64/master/images/mcu-pinout.png" width="600"></a>
+<a href="https://raw.githubusercontent.com/bigbass1997/PIC-CNT64/master/images/without-debounce-inputs.png" target=”_blank”><img src="https://raw.githubusercontent.com/bigbass1997/PIC-CNT64/master/images/without-debounce-inputs.png" width="512"></a>  
 _(Please refer to the KiCad files for the most up-to-date schematic)_
 
 ### Clock
