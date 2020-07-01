@@ -10,3 +10,8 @@ _(Please refer to the KiCad files for the most up-to-date schematic)_
 
 ### Clock
 The PIC18LF4550 by itself can produce an 8MHz clock speed, but this isn't fast enough. A crystal and two ceramic capacitors are required in order to produce the max clock speed for this device (48MHz). The firmware is currently set up such that it expects an 8MHz crystal to be used. The two capacitors should be at least 22pF. A higher capacitance will increase the stability of the oscillator but also increases the start up time. 27pF is known to work well.
+
+### Cycle Timing
+PIC microcontrollers require 4 steps or "cycles" for most instructions (which is much slower than AVR's, such as Arduino's). However, note that when reading the datasheets it will say 1 cycle for such instructions, not 4, as it defines a cycle differently than AVR.
+
+Thus the effective speed of the program is 1/4th that of the clock. Because our clock runs at 48MHz, most often, 12 instructions will take exactly 1us. Some instructions like GOTO and CALL will use more time.
