@@ -2,7 +2,7 @@ The console is known to be able to transmit various commands to the controller. 
 
 | Hex | Name | Status |
 | :---: | :---: | :---: |
-| 0xFF | Reset / Info | Planned |
+| 0xFF | Reset / Info | Supported |
 | 0x00 | Info | Supported |
 | 0x01 | Controller State | Supported |
 | 0x02 | Read Controller Accessory | Researching |
